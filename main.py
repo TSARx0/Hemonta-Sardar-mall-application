@@ -23,17 +23,17 @@ from PyQt5.QtCore import Qt, QTimer, QThread, pyqtSignal
     productDataLastUpdateTime DATETIME
 '''
 globalVariable_existingProductEntryListForDatabase = [
-    ["8941100296592", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 1, "2026-02-23 09:00:00"],
-    ["8941100294543", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 1, "2026-02-23 09:00:00"],
-    ["8941100294574", "Nestle Good food Good Life Follow-up Formula", "LACTOGEN 2", "180g BIB", 160, 1, "2026-02-23 09:00:00"],
-    ["89411002965921", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 1, "2026-02-23 09:00:00"],
-    ["89411002945432", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 1, "2026-02-23 09:00:00"],
-    ["89411002945743", "Nestle Good food Good Life Follow-up Formula", "LACTOGEN 2", "180g BIB", 160, 1, "2026-02-23 09:00:00"],
-    ["89411002965924", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 1, "2026-02-23 09:00:00"],
-    ["89411002945435", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 1, "2026-02-23 09:00:00"],
-    ["89411002945746", "Nestle Good food Good Life Follow-up Formula", "LACTOGEN 2", "180g BIB", 160, 1, "2026-02-23 09:00:00"],
-    ["89411002965927", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 1, "2026-02-23 09:00:00"],
-    ["89411002945438", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 1, "2026-02-23 09:00:00"],
+    ["8941100296592", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 0, "2026-02-23 09:00:00"],
+    ["8941100294543", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 0, "2026-02-23 09:00:00"],
+    ["8941100294574", "Nestle Good food Good Life Follow-up Formula", "LACTOGEN 2", "180g BIB", 160, 14, "2026-02-23 09:00:00"],
+    ["89411002965921", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 0, "2026-02-23 09:00:00"],
+    ["89411002945432", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 0, "2026-02-23 09:00:00"],
+    ["89411002945743", "Nestle Good food Good Life Follow-up Formula", "LACTOGEN 2", "180g BIB", 160, 0, "2026-02-23 09:00:00"],
+    ["89411002965924", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 0, "2026-02-23 09:00:00"],
+    ["89411002945435", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 0, "2026-02-23 09:00:00"],
+    ["89411002945746", "Nestle Good food Good Life Follow-up Formula", "LACTOGEN 2", "180g BIB", 160, 0, "2026-02-23 09:00:00"],
+    ["89411002965927", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 0, "2026-02-23 09:00:00"],
+    ["89411002945438", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 0, "2026-02-23 09:00:00"],
     ["89411002945749", "Nestle Good food Good Life Follow-up Formula", "LACTOGEN 2", "180g BIB", 160, 1, "2026-02-23 09:00:00"],
     ["894110029659211", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "150g BIB", 120, 1, "2026-02-23 09:00:00"],
     ["894110029454322", "Nestle Good food Good Life Starter Infant Formula", "LACTOGEN 1", "180g BIB", 130, 1, "2026-02-23 09:00:00"],
@@ -1090,7 +1090,7 @@ class Screen2_1_1(QWidget):
                     self.table.setItem(row, 4, QTableWidgetItem(f""))
 
             temp_string += (f"___________________________\n"
-                            f"Total: {temp_totalPrice}\n"
+                            f"Total: BDT {temp_totalPrice}\n"
                             f"\n"
                             f"************************\n"
                             f"Thank you for buying with\n"
